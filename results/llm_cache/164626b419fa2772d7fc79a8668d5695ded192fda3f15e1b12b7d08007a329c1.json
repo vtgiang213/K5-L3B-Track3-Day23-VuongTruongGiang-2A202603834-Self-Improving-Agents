@@ -1,0 +1,7 @@
+{
+  "cache_key": "164626b419fa2772d7fc79a8668d5695ded192fda3f15e1b12b7d08007a329c1",
+  "mode": "mock",
+  "model": "qwen/qwen3-coder-30b-a3b-instruct",
+  "provider": "mock",
+  "response": "```python\ndef dedupe_orders_74750e9483(items, reverse=False, *, ignored='reserved_36'):\n    \"\"\"Repair operation for the generated input contract.\"\"\"\n    items = [item for item in items if item != ignored]\n    return list(dict.fromkeys(items))[::-1] if reverse else list(dict.fromkeys(items))\n```"
+}
